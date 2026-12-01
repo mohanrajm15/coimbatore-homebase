@@ -5,8 +5,8 @@ import App from './App';
 // Meta tags configuration for each route
 const routeMeta: Record<string, { title: string; description: string; canonical: string }> = {
   '/': {
-    title: 'Ladies Hostel in Saravanampatti — ₹8,500/mo',
-    description: 'Women-only hostel in Saravanampatti, opened 2025. Private bedroom, in-room kitchen, balcony. ₹8,500/month. Biometric entry, 20 CCTV cameras. Near KGISL & Adithya Techno Park. WhatsApp us for a same-day visit.',
+    title: 'Ladies Hostel in Saravanampatti — ₹9,500/mo',
+    description: 'Women-only hostel in Saravanampatti, opened 2025. Private bedroom, in-room kitchen, balcony. ₹9,500/month. Biometric entry, 20 CCTV cameras. Near KGISL & Adithya Techno Park. WhatsApp us for a same-day visit.',
     canonical: 'https://www.theroyalneststudiohouse.com/'
   },
   '/about': {
@@ -16,7 +16,7 @@ const routeMeta: Record<string, { title: string; description: string; canonical:
   },
   '/rooms': {
     title: 'Twin & Triple Sharing Ladies PG Saravanampatti — Room + Kitchen',
-    description: 'Not a bunk-bed hostel. Every room: private bedroom, attached bathroom, kitchen area, balcony, AC available. Photos of every room type inside. Ladies PG in Saravanampatti from ₹8,500/month.',
+    description: 'Not a bunk-bed hostel. Every room: private bedroom, attached bathroom, kitchen area, balcony, AC available. Photos of every room type inside. Ladies PG in Saravanampatti from ₹9,500/month.',
     canonical: 'https://www.theroyalneststudiohouse.com/rooms'
   },
   '/gallery': {
@@ -30,8 +30,8 @@ const routeMeta: Record<string, { title: string; description: string; canonical:
     canonical: 'https://www.theroyalneststudiohouse.com/location'
   },
   '/pricing': {
-    title: 'Ladies Hostel Saravanampatti Rent: ₹8,500–₹11,500/Month (2026)',
-    description: 'Full rent card, no hidden charges: Deluxe triple ₹8,500, twin ₹9,500, Studio ₹11,500. ₹10,000 deposit, 3-month minimum, electricity billed at actuals. Compare us to any ladies hostel in Saravanampatti.',
+    title: 'Ladies Hostel Saravanampatti Rent: ₹9,500–₹12,500/Month (2026)',
+    description: 'Full rent card, no hidden charges: Deluxe triple ₹9,500, twin ₹10,500, Studio ₹12,500. ₹10,000 deposit, 3-month minimum, electricity billed at actuals. Compare us to any ladies hostel in Saravanampatti.',
     canonical: 'https://www.theroyalneststudiohouse.com/pricing'
   },
   '/testimonials': {
@@ -66,7 +66,7 @@ const routeMeta: Record<string, { title: string; description: string; canonical:
   },
   '/blog/ladies-hostel-monthly-rent-coimbatore': {
     title: 'Ladies Hostel Monthly Rent in Coimbatore - Budget Planning Guide',
-    description: 'Plan your budget for ladies hostel in Saravanampatti Coimbatore. Monthly rent breakdown, included amenities, and cost comparison.',
+    description: 'Plan your budget for ladies hostel in Saravanampatti Coimbatore. Monthly rent breakdown, complimentary amenities, and cost comparison.',
     canonical: 'https://www.theroyalneststudiohouse.com/blog/ladies-hostel-monthly-rent-coimbatore'
   },
   '/blog/saravanampatti-vs-peelamedu-vs-gandhipuram': {
@@ -101,7 +101,7 @@ const routeMeta: Record<string, { title: string; description: string; canonical:
   },
   '/womens-hostel-saravanampatti': {
     title: "Women's Hostel in Saravanampatti | The Royal Nest",
-    description: "Best women's hostel in Saravanampatti, Coimbatore. Safe ladies hostel near KCT Tech Park, KGISL & Adithya Techno Park. AC rooms, WiFi, 24/7 security. Monthly rent from ₹8,500.",
+    description: "Best women's hostel in Saravanampatti, Coimbatore. Safe ladies hostel near KCT Tech Park, KGISL & Adithya Techno Park. AC rooms, WiFi, 24/7 security. Monthly rent from ₹9,500.",
     canonical: 'https://www.theroyalneststudiohouse.com/womens-hostel-saravanampatti'
   },
   '/blog/top-womens-hostels-saravanampatti-comparison': {
@@ -110,8 +110,8 @@ const routeMeta: Record<string, { title: string; description: string; canonical:
     canonical: 'https://www.theroyalneststudiohouse.com/blog/top-womens-hostels-saravanampatti-comparison'
   },
   '/blog/ladies-hostel-rent-saravanampatti-2026': {
-    title: 'Ladies Hostel Rent in Saravanampatti: Real 2026 Prices (₹8,500–₹11,500) | The Royal Nest',
-    description: 'Real ladies hostel rent in Saravanampatti for 2026: Deluxe triple ₹8,500, twin ₹9,500, Studio ₹11,500. ₹10,000 deposit, 3-month minimum, electricity billed at actuals. Full rent card, no hidden charges.',
+    title: 'Ladies Hostel Rent in Saravanampatti: Real 2026 Prices (₹9,500–₹12,500) | The Royal Nest',
+    description: 'Real ladies hostel rent in Saravanampatti for 2026: Deluxe triple ₹9,500, twin ₹10,500, Studio ₹12,500. ₹10,000 deposit, 3-month minimum, electricity billed at actuals. Full rent card, no hidden charges.',
     canonical: 'https://www.theroyalneststudiohouse.com/blog/ladies-hostel-rent-saravanampatti-2026'
   }
 };

@@ -27,21 +27,21 @@ const complimentaryAmenities = [
 const pricingPlans = [
   {
     title: "Deluxe Room (Triple sharing)",
-    price: "₹8,500",
-    deposit: "₹10,000",
-    description: "Ideal for students",
-    features: roomBasics
-  },
-  {
-    title: "Deluxe Room (Twin sharing)",
     price: "₹9,500",
     deposit: "₹10,000",
     description: "Ideal for students",
     features: roomBasics
   },
   {
+    title: "Deluxe Room (Twin sharing)",
+    price: "₹10,500",
+    deposit: "₹10,000",
+    description: "Ideal for students",
+    features: roomBasics
+  },
+  {
     title: "Studio Room (Triple sharing)",
-    price: "₹11,500",
+    price: "₹12,500",
     deposit: "₹10,000",
     description: "Best for working professional",
     features: [...roomBasics.slice(0, 3), "Separate living area", ...roomBasics.slice(3)]
@@ -50,15 +50,15 @@ const pricingPlans = [
 
 const Pricing = () => {
   useEffect(() => {
-    document.title = "Ladies Hostel Saravanampatti Rent: ₹8,500–₹11,500/Month (2026)";
+    document.title = "Ladies Hostel Saravanampatti Rent: ₹9,500–₹12,500/Month (2026)";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Full rent card, no hidden charges: Deluxe triple ₹8,500, twin ₹9,500, Studio ₹11,500. ₹10,000 deposit, 3-month minimum, electricity billed at actuals. Compare us to any ladies hostel in Saravanampatti.");
+      metaDescription.setAttribute("content", "Full rent card, no hidden charges: Deluxe triple ₹9,500, twin ₹10,500, Studio ₹12,500. ₹10,000 deposit, 3-month minimum, electricity billed at actuals. Compare us to any ladies hostel in Saravanampatti.");
     }
     const ogDescription = document.querySelector('meta[property="og:description"]');
-    if (ogDescription) ogDescription.setAttribute("content", "Full rent card, no hidden charges: Deluxe triple ₹8,500, twin ₹9,500, Studio ₹11,500. ₹10,000 deposit, 3-month minimum, electricity billed at actuals. Compare us to any ladies hostel in Saravanampatti.");
+    if (ogDescription) ogDescription.setAttribute("content", "Full rent card, no hidden charges: Deluxe triple ₹9,500, twin ₹10,500, Studio ₹12,500. ₹10,000 deposit, 3-month minimum, electricity billed at actuals. Compare us to any ladies hostel in Saravanampatti.");
     const twitterDescription = document.querySelector('meta[name="twitter:description"]');
-    if (twitterDescription) twitterDescription.setAttribute("content", "Full rent card, no hidden charges: Deluxe triple ₹8,500, twin ₹9,500, Studio ₹11,500. ₹10,000 deposit, 3-month minimum, electricity billed at actuals. Compare us to any ladies hostel in Saravanampatti.");
+    if (twitterDescription) twitterDescription.setAttribute("content", "Full rent card, no hidden charges: Deluxe triple ₹9,500, twin ₹10,500, Studio ₹12,500. ₹10,000 deposit, 3-month minimum, electricity billed at actuals. Compare us to any ladies hostel in Saravanampatti.");
     
     let canonicalLink = document.querySelector('link[rel="canonical"]');
     if (!canonicalLink) {
@@ -86,7 +86,7 @@ const Pricing = () => {
                 Transparent Pricing
               </h1>
               <p className="text-xl text-muted-foreground">
-                Room rent from ₹8,500/month. Amenities complimentary. No hidden charges.
+                Room rent from ₹9,500/month. Amenities complimentary. No hidden charges.
               </p>
             </div>
           </div>

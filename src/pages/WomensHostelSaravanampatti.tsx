@@ -38,12 +38,12 @@ const WomensHostelSaravanampatti = () => {
     document.title = "Women's Hostel in Saravanampatti | The Royal Nest";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Best women's hostel in Saravanampatti, Coimbatore. Safe ladies hostel near KCT Tech Park, KGISL & Adithya Techno Park. AC rooms, WiFi, 24/7 security. Monthly rent from ₹8,500.");
+      metaDescription.setAttribute("content", "Best women's hostel in Saravanampatti, Coimbatore. Safe ladies hostel near KCT Tech Park, KGISL & Adithya Techno Park. AC rooms, WiFi, 24/7 security. Monthly rent from ₹9,500.");
     }
     const ogDescription = document.querySelector('meta[property="og:description"]');
-    if (ogDescription) ogDescription.setAttribute("content", "Best women's hostel in Saravanampatti, Coimbatore. Safe ladies hostel near KCT Tech Park, KGISL & Adithya Techno Park. AC rooms, WiFi, 24/7 security. Monthly rent from ₹8,500.");
+    if (ogDescription) ogDescription.setAttribute("content", "Best women's hostel in Saravanampatti, Coimbatore. Safe ladies hostel near KCT Tech Park, KGISL & Adithya Techno Park. AC rooms, WiFi, 24/7 security. Monthly rent from ₹9,500.");
     const twitterDescription = document.querySelector('meta[name="twitter:description"]');
-    if (twitterDescription) twitterDescription.setAttribute("content", "Best women's hostel in Saravanampatti, Coimbatore. Safe ladies hostel near KCT Tech Park, KGISL & Adithya Techno Park. AC rooms, WiFi, 24/7 security. Monthly rent from ₹8,500.");
+    if (twitterDescription) twitterDescription.setAttribute("content", "Best women's hostel in Saravanampatti, Coimbatore. Safe ladies hostel near KCT Tech Park, KGISL & Adithya Techno Park. AC rooms, WiFi, 24/7 security. Monthly rent from ₹9,500.");
     
     let canonicalLink = document.querySelector('link[rel="canonical"]');
     if (!canonicalLink) {
@@ -70,7 +70,7 @@ const WomensHostelSaravanampatti = () => {
         "postalCode": "641035",
         "addressCountry": "IN"
       },
-      "priceRange": "₹8,500 - ₹11,500/month",
+      "priceRange": "₹9,500 - ₹12,500/month",
       "amenityFeature": [
         { "@type": "LocationFeatureSpecification", "name": "Air Conditioning", "value": true },
         { "@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true },
@@ -137,7 +137,7 @@ const WomensHostelSaravanampatti = () => {
   const faqs = [
     {
       question: "What is the monthly rent for women's hostel in Saravanampatti?",
-      answer: "Monthly rent starts from ₹8,500 for Deluxe rooms (triple sharing) and ₹11,500 for Suite rooms (triple sharing). Rent is for the room only; WiFi, housekeeping and other amenities are complimentary."
+      answer: "Monthly rent starts at ₹9,500 for Deluxe rooms (triple sharing), ₹10,500 for Deluxe rooms (twin sharing), and ₹12,500 for Studio rooms (triple sharing). Rent is for the room only; WiFi, housekeeping and other amenities are complimentary."
     },
     {
       question: "Is the women's hostel near IT parks in Saravanampatti?",
@@ -199,7 +199,7 @@ const WomensHostelSaravanampatti = () => {
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground mb-8">
                 Safe, comfortable & modern ladies hostel near KCT Tech Park, KGISL & Adithya Techno Park. 
-                AC rooms with WiFi, 24/7 security, and housekeeping. Monthly rent from ₹8,500.
+                AC rooms with WiFi, 24/7 security, and housekeeping. Monthly rent from ₹9,500.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link to="/contact">

@@ -59,7 +59,7 @@ const FAQ = () => {
   const faqs = [
     {
       question: "What is the monthly rent for ladies hostel in Saravanampatti?",
-      answer: "Our monthly rent ranges from ₹8,500 to ₹11,500 depending on room type. Deluxe rooms start at ₹8,500 per month for triple occupancy, while Suite rooms are ₹11,500 per month for triple occupancy. Rent is for the room only; WiFi, housekeeping and other amenities are complimentary."
+      answer: "Our monthly room rent ranges from ₹9,500 to ₹12,500 depending on room type and sharing. Deluxe triple sharing is ₹9,500, Deluxe twin sharing is ₹10,500, and Studio triple sharing is ₹12,500. Rent is for the room only; WiFi, housekeeping and other amenities are complimentary."
     },
     {
       question: "Is the ladies hostel near KCT Tech Park and KGISL?",

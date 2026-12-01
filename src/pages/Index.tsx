@@ -10,15 +10,15 @@ import { useEffect } from "react";
 
 const Index = () => {
   useEffect(() => {
-    document.title = "Ladies Hostel in Saravanampatti — ₹8,500/mo";
+    document.title = "Ladies Hostel in Saravanampatti — ₹9,500/mo";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Women-only hostel in Saravanampatti, opened 2025. Private bedroom, in-room kitchen, balcony. ₹8,500/month. Biometric entry, 20 CCTV cameras. Near KGISL & Adithya Techno Park. WhatsApp us for a same-day visit.");
+      metaDescription.setAttribute("content", "Women-only hostel in Saravanampatti, opened 2025. Private bedroom, in-room kitchen, balcony. ₹9,500/month. Biometric entry, 20 CCTV cameras. Near KGISL & Adithya Techno Park. WhatsApp us for a same-day visit.");
     }
     const ogDescription = document.querySelector('meta[property="og:description"]');
-    if (ogDescription) ogDescription.setAttribute("content", "Women-only hostel in Saravanampatti, opened 2025. Private bedroom, in-room kitchen, balcony. ₹8,500/month. Biometric entry, 20 CCTV cameras. Near KGISL & Adithya Techno Park. WhatsApp us for a same-day visit.");
+    if (ogDescription) ogDescription.setAttribute("content", "Women-only hostel in Saravanampatti, opened 2025. Private bedroom, in-room kitchen, balcony. ₹9,500/month. Biometric entry, 20 CCTV cameras. Near KGISL & Adithya Techno Park. WhatsApp us for a same-day visit.");
     const twitterDescription = document.querySelector('meta[name="twitter:description"]');
-    if (twitterDescription) twitterDescription.setAttribute("content", "Women-only hostel in Saravanampatti, opened 2025. Private bedroom, in-room kitchen, balcony. ₹8,500/month. Biometric entry, 20 CCTV cameras. Near KGISL & Adithya Techno Park. WhatsApp us for a same-day visit.");
+    if (twitterDescription) twitterDescription.setAttribute("content", "Women-only hostel in Saravanampatti, opened 2025. Private bedroom, in-room kitchen, balcony. ₹9,500/month. Biometric entry, 20 CCTV cameras. Near KGISL & Adithya Techno Park. WhatsApp us for a same-day visit.");
     
     let canonicalLink = document.querySelector('link[rel="canonical"]');
     if (!canonicalLink) {
